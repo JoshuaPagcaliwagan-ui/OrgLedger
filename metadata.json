@@ -1,0 +1,6 @@
+{
+  "name": "OrgLedger — Student Organization Management System",
+  "description": "Student Organization Management System for tracking multi-organization memberships, semester committees, executive roles, events, membership fees, and financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
